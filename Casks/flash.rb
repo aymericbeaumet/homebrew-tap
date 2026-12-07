@@ -1,10 +1,10 @@
 # This cask is automatically updated by aymericbeaumet/flash. DO NOT EDIT.
 
 cask "flash" do
-  version "2.0.0"
-  sha256 "cd9778d5e9beef398fbe854b84aa1335246079fe82e389c46e037e22f824f394"
+  version "3.0.0"
+  sha256 "da075671ce9ea1483ac038364fe86b7fec692c34ba5a33118864581963ba154d"
 
-  url "https://github.com/aymericbeaumet/flash/releases/download/2.0.0/Flash-2.0.0.zip",
+  url "https://github.com/aymericbeaumet/flash/releases/download/3.0.0/Flash-3.0.0.zip",
       verified: "github.com/aymericbeaumet/flash/"
   name "Flash"
   desc "Keyboard hints to click any on-screen control"
