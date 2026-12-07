@@ -1,29 +1,29 @@
 class Aggr < Formula
   desc "Git-native feed reader: aggr.toml in, static site out"
   homepage "https://github.com/aymericbeaumet/aggr"
-  version "3.0.1"
+  version "3.1.0"
   license "MIT"
   depends_on "git"
 
   on_macos do
     on_arm do
-      url "https://github.com/aymericbeaumet/aggr/releases/download/v3.0.1/aggr-darwin-arm64.tar.gz"
-      sha256 "119b592b2ff8c79d3a5cac4cbecb9c9b268103bdef0130001cd2869510b7938f"
+      url "https://github.com/aymericbeaumet/aggr/releases/download/v3.1.0/aggr-darwin-arm64.tar.gz"
+      sha256 "6ff4e986b432e3a856faab77d377dea9f0db6ae44acd8f3d34d5955c72fdb10e"
     end
     on_intel do
-      url "https://github.com/aymericbeaumet/aggr/releases/download/v3.0.1/aggr-darwin-amd64.tar.gz"
-      sha256 "4b29890953db7172547debe53e5cea181360c9d442dee184f1b16e160696dc72"
+      url "https://github.com/aymericbeaumet/aggr/releases/download/v3.1.0/aggr-darwin-amd64.tar.gz"
+      sha256 "e112554e993a81971dd72b5360e8b05252052e8befe6a57e4c997a8829e70115"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/aymericbeaumet/aggr/releases/download/v3.0.1/aggr-linux-arm64.tar.gz"
-      sha256 "3119202ce8656279fce404774e33d34f8ccdbe654776d08373525e94cf89f3bd"
+      url "https://github.com/aymericbeaumet/aggr/releases/download/v3.1.0/aggr-linux-arm64.tar.gz"
+      sha256 "c2b8a2bae3eeab94b515c3325b910ae2bdb8ddac1859c7deea0e71a249fec5ec"
     end
     on_intel do
-      url "https://github.com/aymericbeaumet/aggr/releases/download/v3.0.1/aggr-linux-amd64.tar.gz"
-      sha256 "8b7dcd88316cc29a12c1dd3b7ceb51ba6c029b1f3da1ad516a15e61678687012"
+      url "https://github.com/aymericbeaumet/aggr/releases/download/v3.1.0/aggr-linux-amd64.tar.gz"
+      sha256 "c5dadae3ff1ff05b7107c5fb2d86c638a00ad233f1364295ec440f9ad92c2749"
     end
   end
 
